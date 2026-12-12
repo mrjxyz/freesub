@@ -1,0 +1,53 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇿🇦 南非 (South Africa) 01 - xiaohe
+  server: 187.55.160.179
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7ea64823-220c-470d-80f4-ee157299e41f
+  tls: true
+  servername: alder-fen.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: lqf494l6wg00q71y
+- name: 🇿🇦 南非 (South Africa) 02 - xiaohe
+  server: 102.37.156.224
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+- name: 🇿🇦 南非 (South Africa) 03 - xiaohe
+  server: 102.133.165.160
+  port: 16233
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇿🇦 南非 (South Africa) 01 - xiaohe
+  - 🇿🇦 南非 (South Africa) 02 - xiaohe
+  - 🇿🇦 南非 (South Africa) 03 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 120
+  tolerance: 150
+  lazy: true
+  proxies:
+  - 🇿🇦 南非 (South Africa) 01 - xiaohe
+  - 🇿🇦 南非 (South Africa) 02 - xiaohe
+  - 🇿🇦 南非 (South Africa) 03 - xiaohe
+rules:
+- MATCH,PROXIES
