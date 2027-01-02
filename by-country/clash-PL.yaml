@@ -1,0 +1,482 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇵🇱 波兰 (Poland) 01 - xiaohe
+  server: 217.30.10.44
+  port: 9095
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: N7j3pdTYkKmsy8CR
+- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
+  server: 217.30.10.44
+  port: 9071
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mENfxTFQpRKKh4As
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
+  server: 217.30.10.44
+  port: 9052
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: jt2ekBNc9HuVtm2a
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+  server: 217.30.10.44
+  port: 9041
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: 217.30.10.44
+  port: 9099
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 7heRqkPG3hg4UnRm
+- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
+  server: 217.30.10.44
+  port: 9006
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: FAdUvMJUq5vDgKEq
+- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
+  server: 217.30.10.44
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
+  server: 217.30.10.44
+  port: 9063
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: aQqJbtwFGcCCaeL3
+- name: 🇵🇱 波兰 (Poland) 09 - xiaohe
+  server: 84.20.4.84
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
+  server: 217.30.10.44
+  port: 9062
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 波兰 (Poland) 11 - xiaohe
+  server: 178.95.224.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇱 波兰 (Poland) 12 - xiaohe
+  server: 217.30.10.44
+  port: 9076
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S2zDyyPcmZN2h8EC
+- name: 🇵🇱 波兰 (Poland) 13 - xiaohe
+  server: 178.95.224.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇱 波兰 (Poland) 14 - xiaohe
+  server: 54.37.131.126
+  port: 80
+  udp: true
+  type: vmess
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+- name: 🇵🇱 波兰 (Poland) 15 - xiaohe
+  server: 178.95.224.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 16 - xiaohe
+  server: 178.95.224.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 17 - xiaohe
+  server: 178.95.224.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 18 - xiaohe
+  server: 191.217.253.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: c9dcf142-10a2-4864-8359-71d4a211b512
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 191.217.253.12
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 19 - xiaohe
+  server: 178.95.224.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 20 - xiaohe
+  server: 84.20.4.84
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 21 - xiaohe
+  server: 151.115.90.91
+  port: 6167
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: hicmg.info
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 22 - xiaohe
+  server: 151.115.90.66
+  port: 7937
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: rerumox.nl
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 23 - xiaohe
+  server: 151.115.90.68
+  port: 9193
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: perferendisfh.net
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 24 - xiaohe
+  server: 151.115.89.179
+  port: 7382
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: nonhr.info
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 25 - xiaohe
+  server: 151.115.90.69
+  port: 6266
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: recusandaeoa.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 26 - xiaohe
+  server: 151.115.89.11
+  port: 6658
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: utpn.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 27 - xiaohe
+  server: 151.115.88.57
+  port: 6613
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: consequaturvk.biz
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 28 - xiaohe
+  server: 151.115.96.109
+  port: 7890
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: autha.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 29 - xiaohe
+  server: 151.115.90.48
+  port: 7298
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: velitkm.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 30 - xiaohe
+  server: 151.115.96.84
+  port: 6748
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: culpavd.net
+  client-fingerprint: ''
+- name: 🇵🇱 波兰 (Poland) 31 - xiaohe
+  server: 151.115.90.20
+  port: 7362
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: sitvh.info
+  client-fingerprint: ''
+- name: 🇵🇱 波兰 (Poland) 32 - xiaohe
+  server: 178.95.224.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 33 - xiaohe
+  server: 82.41.188.171
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  tls: true
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+    short-id: 1fd40b10222db7e5
+  servername: 3642abt.pl4.fernpath.top
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 34 - xiaohe
+  server: 45.198.0.147
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 8e45bf00-1479-42fc-93b4-2afea7940557
+  sni: pl.sk33t.lol
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 35 - xiaohe
+  server: 82.41.188.67
+  port: 443
+  udp: true
+  type: vless
+  uuid: 97095dcd-28c1-40c6-be6f-aa1679119586
+  tls: true
+  reality-opts:
+    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
+    short-id: a617e095283c19d1
+  servername: 9adc8ft.pl14.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 36 - xiaohe
+  server: 151.115.89.182
+  port: 6679
+  udp: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: utks.nl
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 37 - xiaohe
+  server: 178.20.46.61
+  port: 2053
+  udp: true
+  type: vless
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ
+    short-id: be6f7f3b9e3a816c
+  servername: spbu.ru
+  client-fingerprint: qq
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇵🇱 波兰 (Poland) 01 - xiaohe
+  - 🇵🇱 波兰 (Poland) 02 - xiaohe
+  - 🇵🇱 波兰 (Poland) 03 - xiaohe
+  - 🇵🇱 波兰 (Poland) 04 - xiaohe
+  - 🇵🇱 波兰 (Poland) 05 - xiaohe
+  - 🇵🇱 波兰 (Poland) 06 - xiaohe
+  - 🇵🇱 波兰 (Poland) 07 - xiaohe
+  - 🇵🇱 波兰 (Poland) 08 - xiaohe
+  - 🇵🇱 波兰 (Poland) 09 - xiaohe
+  - 🇵🇱 波兰 (Poland) 10 - xiaohe
+  - 🇵🇱 波兰 (Poland) 11 - xiaohe
+  - 🇵🇱 波兰 (Poland) 12 - xiaohe
+  - 🇵🇱 波兰 (Poland) 13 - xiaohe
+  - 🇵🇱 波兰 (Poland) 14 - xiaohe
+  - 🇵🇱 波兰 (Poland) 15 - xiaohe
+  - 🇵🇱 波兰 (Poland) 16 - xiaohe
+  - 🇵🇱 波兰 (Poland) 17 - xiaohe
+  - 🇵🇱 波兰 (Poland) 18 - xiaohe
+  - 🇵🇱 波兰 (Poland) 19 - xiaohe
+  - 🇵🇱 波兰 (Poland) 20 - xiaohe
+  - 🇵🇱 波兰 (Poland) 21 - xiaohe
+  - 🇵🇱 波兰 (Poland) 22 - xiaohe
+  - 🇵🇱 波兰 (Poland) 23 - xiaohe
+  - 🇵🇱 波兰 (Poland) 24 - xiaohe
+  - 🇵🇱 波兰 (Poland) 25 - xiaohe
+  - 🇵🇱 波兰 (Poland) 26 - xiaohe
+  - 🇵🇱 波兰 (Poland) 27 - xiaohe
+  - 🇵🇱 波兰 (Poland) 28 - xiaohe
+  - 🇵🇱 波兰 (Poland) 29 - xiaohe
+  - 🇵🇱 波兰 (Poland) 30 - xiaohe
+  - 🇵🇱 波兰 (Poland) 31 - xiaohe
+  - 🇵🇱 波兰 (Poland) 32 - xiaohe
+  - 🇵🇱 波兰 (Poland) 33 - xiaohe
+  - 🇵🇱 波兰 (Poland) 34 - xiaohe
+  - 🇵🇱 波兰 (Poland) 35 - xiaohe
+  - 🇵🇱 波兰 (Poland) 36 - xiaohe
+  - 🇵🇱 波兰 (Poland) 37 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 120
+  tolerance: 150
+  lazy: true
+  proxies:
+  - 🇵🇱 波兰 (Poland) 01 - xiaohe
+  - 🇵🇱 波兰 (Poland) 02 - xiaohe
+  - 🇵🇱 波兰 (Poland) 03 - xiaohe
+  - 🇵🇱 波兰 (Poland) 04 - xiaohe
+  - 🇵🇱 波兰 (Poland) 05 - xiaohe
+  - 🇵🇱 波兰 (Poland) 06 - xiaohe
+  - 🇵🇱 波兰 (Poland) 07 - xiaohe
+  - 🇵🇱 波兰 (Poland) 08 - xiaohe
+  - 🇵🇱 波兰 (Poland) 09 - xiaohe
+  - 🇵🇱 波兰 (Poland) 10 - xiaohe
+  - 🇵🇱 波兰 (Poland) 11 - xiaohe
+  - 🇵🇱 波兰 (Poland) 12 - xiaohe
+  - 🇵🇱 波兰 (Poland) 13 - xiaohe
+  - 🇵🇱 波兰 (Poland) 14 - xiaohe
+  - 🇵🇱 波兰 (Poland) 15 - xiaohe
+  - 🇵🇱 波兰 (Poland) 16 - xiaohe
+  - 🇵🇱 波兰 (Poland) 17 - xiaohe
+  - 🇵🇱 波兰 (Poland) 18 - xiaohe
+  - 🇵🇱 波兰 (Poland) 19 - xiaohe
+  - 🇵🇱 波兰 (Poland) 20 - xiaohe
+  - 🇵🇱 波兰 (Poland) 21 - xiaohe
+  - 🇵🇱 波兰 (Poland) 22 - xiaohe
+  - 🇵🇱 波兰 (Poland) 23 - xiaohe
+  - 🇵🇱 波兰 (Poland) 24 - xiaohe
+  - 🇵🇱 波兰 (Poland) 25 - xiaohe
+  - 🇵🇱 波兰 (Poland) 26 - xiaohe
+  - 🇵🇱 波兰 (Poland) 27 - xiaohe
+  - 🇵🇱 波兰 (Poland) 28 - xiaohe
+  - 🇵🇱 波兰 (Poland) 29 - xiaohe
+  - 🇵🇱 波兰 (Poland) 30 - xiaohe
+  - 🇵🇱 波兰 (Poland) 31 - xiaohe
+  - 🇵🇱 波兰 (Poland) 32 - xiaohe
+  - 🇵🇱 波兰 (Poland) 33 - xiaohe
+  - 🇵🇱 波兰 (Poland) 34 - xiaohe
+  - 🇵🇱 波兰 (Poland) 35 - xiaohe
+  - 🇵🇱 波兰 (Poland) 36 - xiaohe
+  - 🇵🇱 波兰 (Poland) 37 - xiaohe
+rules:
+- MATCH,PROXIES
